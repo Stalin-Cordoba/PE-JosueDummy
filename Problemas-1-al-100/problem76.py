@@ -1,4 +1,4 @@
-# NOTA: Esta es una función recursiva!
+# NOTA: Esta es una función recursiva! (Shoutout a: comocomocomocomo)
 # Se usa para que los números a utilizar, se puedan expresar en números más pequeños
 def combinaciones(obje, i, numeritos):
     
