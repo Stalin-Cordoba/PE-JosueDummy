@@ -1,4 +1,6 @@
-numero = 2
+def main():
+
+    numero = 2
 
     conteo = 0
 
@@ -14,7 +16,9 @@ numero = 2
 
         if esPrimo:
 
-            print(numero)
             conteo += 1
 
         numero += 1
+
+    print(numero)
+main()
